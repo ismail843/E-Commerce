@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="nav container">
+        <a href="#" class="logo">Ecommerce</a>
+        <div class="cart-icon" id="cart-icon">
+          <i class="ri-shopping-cart-2-line"></i>
+          <span id="cart-count">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Products -->
+    <div class="products container">
+      <div class="product-card">
+        <img src="images/product-1.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Mint Green Shirt</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$129</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-2.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Retro Music</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-3.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Plane Hoodiet </h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$159</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-4.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Golden Perfume</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-5.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Sleek Speaker</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-6.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Smart watch</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-7.jpg" alt="" class="product-image" />
+        <h2 class="product-name">HangBag</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-8.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Retro Music</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-9.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Retro Music</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-10.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Retro Music</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-11.jpg" alt="" class="product-image" />
+        <h2 class="product-name">Retro Music</h2>
+        <div class="product-info">
+          <div class="price-data">
+            <h2 class="product-price">$1299</h2>
+            <p>Details</p>
+          </div>
+          <div class="add-to-cart" onclick="addToCart(this.closest('.product-card'))">
+            <i class="ri-add-line"></i>
+          </div>
+        </div>
+      </div>
+      <!-- Add more product cards here (same format) -->
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-model">
+      <div class="cart-head">
+        <h2>Your Cart</h2>
+        <button class="close-btn">×</button>
+      </div>
+
+      <ul id="cart-items"></ul>
+
+      <div class="cart-total">
+        Total: $<span id="total-price">0</span>
+      </div>
+
+      <div class="checkout-btn">Checkout</div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
